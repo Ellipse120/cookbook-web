@@ -1,5 +1,5 @@
 {
-  "server_time": "2026-11-17 21:13:39",
+  "server_time": "2026-12-01 17:43:21",
   "baby": {
     "id": 124116844,
     "nickname": "小满",
@@ -30,8 +30,8 @@
     "baby_id": 124116844,
     "relation": 2,
     "relation_name": "爸爸",
-    "come_number": 7301,
-    "come_time": "2026-11-17 20:31:57",
+    "come_number": 7412,
+    "come_time": "2026-12-01 16:35:23",
     "role": 100,
     "open_dynamic": true,
     "last_footprint_at": "2025-09-22 23:51:03",
@@ -53,6 +53,42 @@
   "latest_upload_time": "",
   "own_line_record_id": 1,
   "records": [
+    {
+      "id": 2760627969,
+      "user_id": 608367633,
+      "user_name": "爸爸",
+      "content": "",
+      "look_limit": 1,
+      "mark": 0,
+      "record_date": "2026-11-21",
+      "create_at": "2026-11-21 20:00:31",
+      "is_owner": true,
+      "can_edit": true,
+      "can_share": true,
+      "type": 0,
+      "comment_limit": false,
+      "pregnant_photo": false,
+      "app": 3,
+      "baby_type": 0,
+      "guid": "yQUlSqpk4jj4RME6A191d7aiQzku76Vs9ex-zS-UE-mN6APsnqnmuivmvNnjwZHR",
+      "is_privacy": false,
+      "record_detail": null,
+      "growth_detail": {
+        "id": 72748520,
+        "weight": 10.35,
+        "background": "https://sc.seeyouyima.com/bbj/img/hw/bg_m.png",
+        "uri": "meiyou:///tools/height_weight_curve"
+      },
+      "fetal_movement_detail": {},
+      "fetal_biometry_detail": {},
+      "fetal_heart_detail": {},
+      "comments": [],
+      "likes": [],
+      "geo": null,
+      "tags": [],
+      "mark_events": [],
+      "create_type": 0
+    },
     {
       "id": 2745292984,
       "user_id": 608367633,
@@ -2058,42 +2094,6 @@
       "tags": [],
       "mark_events": [],
       "create_type": 0
-    },
-    {
-      "id": 2169538570,
-      "user_id": 409898538,
-      "user_name": "妈妈",
-      "content": "",
-      "look_limit": 1,
-      "mark": 0,
-      "record_date": "2025-10-06",
-      "create_at": "2025-10-06 18:40:37",
-      "is_owner": false,
-      "can_edit": true,
-      "can_share": true,
-      "type": 0,
-      "comment_limit": false,
-      "pregnant_photo": false,
-      "app": 3,
-      "baby_type": 0,
-      "guid": "yQUlSqpk4jj4RME6A191d7aiQzku76Vs9ex-zS-UE-nNIs3AHTpgN1IgNmSAmGA8",
-      "is_privacy": false,
-      "record_detail": null,
-      "growth_detail": {
-        "id": 47120655,
-        "weight": 3.68,
-        "background": "https://sc.seeyouyima.com/bbj/img/hw/bg_m.png",
-        "uri": "meiyou:///tools/height_weight_curve"
-      },
-      "fetal_movement_detail": {},
-      "fetal_biometry_detail": {},
-      "fetal_heart_detail": {},
-      "comments": [],
-      "likes": [],
-      "geo": null,
-      "tags": [],
-      "mark_events": [],
-      "create_type": 0
     }
   ],
   "guide_img_list": [
@@ -2102,13 +2102,14 @@
       "uri": "meiyou:///seeyoubaby/photo/select",
       "picture": "https://embryo-video.tianya.tv/bbjpic/1012woyaobaocun_1017x1029.pag",
       "type": 3,
-      "timeline_day": 425,
+      "timeline_day": 439,
       "small_picture": "",
       "title": "",
       "sub_title": "",
       "button_text": "",
       "style": 1,
-      "replace_image_type": 0
+      "replace_image_type": 0,
+      "y": 7
     },
     {
       "id": 185,
@@ -2121,7 +2122,8 @@
       "sub_title": "",
       "button_text": "",
       "style": 1,
-      "replace_image_type": 0
+      "replace_image_type": 0,
+      "y": 7
     }
   ],
   "merge_prenatal_empty": false,

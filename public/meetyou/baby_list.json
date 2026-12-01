@@ -238101,8 +238101,143 @@
     ]
   },
   {
+    "date": "2026-12-01",
+    "records": [
+      {
+        "id": 6580951428,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-12-01 15:03:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-12-01 15:03:52",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6579710067,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-12-01 09:58:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-12-01 10:45:59",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6579456503,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-12-01 00:00:00",
+        "end_at": "2026-12-01 09:50:59",
+        "record_detail": {
+          "relation_id": 6579456502,
+          "time_source": 1
+        },
+        "quantity": 35459,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-12-01 09:51:01",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了9小时51分钟",
+        "unit_type": 1,
+        "draft_id": 272888831,
+        "bbj_baby_id": 124116844
+      }
+    ],
+    "summary": {
+      "date": "2026-12-01",
+      "detail": [
+        {
+          "uni": "2_0",
+          "name": "睡眠",
+          "record_type": 2,
+          "count": 1,
+          "time": 35459,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        },
+        {
+          "uni": "4_0",
+          "name": "换尿布",
+          "record_type": 4,
+          "count": 2,
+          "time": 0,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        }
+      ]
+    }
+  },
+  {
     "date": "2026-11-17",
     "records": [
+      {
+        "id": 6507649153,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-17 20:12:00",
+        "end_at": "2026-11-17 23:59:59",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 13679,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-18 08:10:07",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了3小时48分钟",
+        "unit_type": 1,
+        "draft_id": 266062009,
+        "bbj_baby_id": 124116844
+      },
       {
         "id": 6505644028,
         "user_id": 608367633,
@@ -238124,7 +238259,8 @@
         "record_type_name": "换尿布",
         "record_content": "嘘嘘",
         "unit_type": 0,
-        "draft_id": 0
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
       },
       {
         "id": 6504446700,
@@ -238155,7 +238291,8 @@
         "record_type_name": "营养补剂",
         "record_content": "维生素AD，1粒",
         "unit_type": 0,
-        "draft_id": 0
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
       },
       {
         "id": 6504087046,
@@ -238180,7 +238317,8 @@
         "record_type_name": "睡眠",
         "record_content": "睡了2小时28分钟",
         "unit_type": 1,
-        "draft_id": 265849225
+        "draft_id": 265849225,
+        "bbj_baby_id": 124116844
       },
       {
         "id": 6503391419,
@@ -238203,7 +238341,8 @@
         "record_type_name": "换尿布",
         "record_content": "嘘嘘",
         "unit_type": 0,
-        "draft_id": 0
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
       },
       {
         "id": 6502187415,
@@ -238226,7 +238365,8 @@
         "record_type_name": "换尿布",
         "record_content": "嘘嘘",
         "unit_type": 0,
-        "draft_id": 0
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
       },
       {
         "id": 6502188582,
@@ -238252,7 +238392,8 @@
         "record_type_name": "睡眠",
         "record_content": "睡了8小时2分钟",
         "unit_type": 1,
-        "draft_id": 265594305
+        "draft_id": 265594305,
+        "bbj_baby_id": 124116844
       }
     ],
     "summary": {
@@ -238262,8 +238403,8 @@
           "uni": "2_0",
           "name": "睡眠",
           "record_type": 2,
-          "count": 2,
-          "time": 37779,
+          "count": 3,
+          "time": 51458,
           "milliliter": 0,
           "gram": 0,
           "new_gram": "",
@@ -238275,6 +238416,3258 @@
           "name": "换尿布",
           "record_type": 4,
           "count": 3,
+          "time": 0,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        },
+        {
+          "uni": "11_0",
+          "name": "营养补剂",
+          "record_type": 11,
+          "count": 1,
+          "time": 0,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-11-18",
+    "records": [
+      {
+        "id": 6512782094,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-18 19:35:00",
+        "end_at": "2026-11-18 23:59:59",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 15899,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-19 06:50:14",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了4小时25分钟",
+        "unit_type": 1,
+        "draft_id": 266568866,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6510868126,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 43,
+        "start_at": "2026-11-18 19:32:00",
+        "end_at": "",
+        "record_detail": {
+          "shit_color": 2,
+          "shit_shape": 2
+        },
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-18 19:45:54",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "臭臭+嘘嘘 黄绿色、干稠",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6509921112,
+        "user_id": 608367633,
+        "uni": "11_0",
+        "record_type": 11,
+        "record_category": 0,
+        "start_at": "2026-11-18 16:05:00",
+        "end_at": "",
+        "record_detail": {
+          "nutritional_supplements": [
+            {
+              "name": "维生素AD",
+              "quantity": "1",
+              "unit": "粒"
+            }
+          ]
+        },
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-18 16:06:01",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "营养补剂",
+        "record_content": "维生素AD，1粒",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6509844211,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-18 15:48:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-18 15:48:52",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6509252776,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-18 11:30:00",
+        "end_at": "2026-11-18 13:29:00",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 7140,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-18 13:35:25",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了1小时59分钟",
+        "unit_type": 1,
+        "draft_id": 266346739,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6509042327,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-18 08:34:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-18 12:54:04",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6507649154,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-18 00:00:00",
+        "end_at": "2026-11-18 08:03:00",
+        "record_detail": {
+          "relation_id": 6507649153,
+          "time_source": 1
+        },
+        "quantity": 28980,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-18 08:10:07",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了8小时3分钟",
+        "unit_type": 1,
+        "draft_id": 266062009,
+        "bbj_baby_id": 124116844
+      }
+    ],
+    "summary": {
+      "date": "2026-11-18",
+      "detail": [
+        {
+          "uni": "2_0",
+          "name": "睡眠",
+          "record_type": 2,
+          "count": 3,
+          "time": 52019,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        },
+        {
+          "uni": "4_0",
+          "name": "换尿布",
+          "record_type": 4,
+          "count": 3,
+          "time": 0,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        },
+        {
+          "uni": "11_0",
+          "name": "营养补剂",
+          "record_type": 11,
+          "count": 1,
+          "time": 0,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-11-19",
+    "records": [
+      {
+        "id": 6518659417,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-19 23:06:00",
+        "end_at": "2026-11-19 23:59:59",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 3239,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-20 08:19:23",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了54分钟",
+        "unit_type": 1,
+        "draft_id": 267201902,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6517183082,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-19 22:18:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-19 22:42:59",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6516487203,
+        "user_id": 608367633,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-19 19:20:00",
+        "end_at": "2026-11-19 20:01:00",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 2460,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-19 20:08:01",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了41分钟",
+        "unit_type": 1,
+        "draft_id": 267083437,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6516330273,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-19 19:16:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-19 19:34:06",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6515657107,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-19 14:02:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-19 17:02:35",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6517184455,
+        "user_id": 608367633,
+        "uni": "11_0",
+        "record_type": 11,
+        "record_category": 0,
+        "start_at": "2026-11-19 13:46:00",
+        "end_at": "",
+        "record_detail": {
+          "nutritional_supplements": [
+            {
+              "name": "维生素AD",
+              "quantity": "1",
+              "unit": "粒"
+            }
+          ]
+        },
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-19 22:43:25",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "营养补剂",
+        "record_content": "维生素AD，1粒",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6514790123,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-19 11:35:00",
+        "end_at": "2026-11-19 13:43:00",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 7680,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-19 13:47:25",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了2小时8分钟",
+        "unit_type": 1,
+        "draft_id": 266865784,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6512865750,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-19 06:50:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-19 07:12:34",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6512782097,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-19 00:00:00",
+        "end_at": "2026-11-19 06:20:00",
+        "record_detail": {
+          "relation_id": 6512782094,
+          "time_source": 1
+        },
+        "quantity": 22800,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-19 06:50:14",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了6小时20分钟",
+        "unit_type": 1,
+        "draft_id": 266568866,
+        "bbj_baby_id": 124116844
+      }
+    ],
+    "summary": {
+      "date": "2026-11-19",
+      "detail": [
+        {
+          "uni": "2_0",
+          "name": "睡眠",
+          "record_type": 2,
+          "count": 4,
+          "time": 36179,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        },
+        {
+          "uni": "4_0",
+          "name": "换尿布",
+          "record_type": 4,
+          "count": 4,
+          "time": 0,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        },
+        {
+          "uni": "11_0",
+          "name": "营养补剂",
+          "record_type": 11,
+          "count": 1,
+          "time": 0,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-11-22",
+    "records": [
+      {
+        "id": 6534901330,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-22 23:47:29",
+        "end_at": "2026-11-22 23:59:59",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 750,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-23 08:16:18",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了13分钟",
+        "unit_type": 1,
+        "draft_id": 268763086,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6533284518,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 43,
+        "start_at": "2026-11-22 21:47:00",
+        "end_at": "",
+        "record_detail": {
+          "shit_color": 3,
+          "shit_shape": 7
+        },
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-22 21:58:27",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "臭臭+嘘嘘 墨绿色、泥土状",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6532977447,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-22 20:13:57",
+        "end_at": "2026-11-22 20:52:05",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 2288,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-22 20:52:05",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了38分钟",
+        "unit_type": 1,
+        "draft_id": 268654955,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6533286695,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-22 17:58:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-22 21:58:51",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6531667443,
+        "user_id": 608367633,
+        "uni": "11_0",
+        "record_type": 11,
+        "record_category": 0,
+        "start_at": "2026-11-22 16:00:00",
+        "end_at": "",
+        "record_detail": {
+          "nutritional_supplements": [
+            {
+              "name": "维生素AD",
+              "quantity": "1",
+              "unit": "粒"
+            }
+          ]
+        },
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-22 16:00:28",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "营养补剂",
+        "record_content": "维生素AD，1粒",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6531668228,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-22 15:02:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-22 16:00:47",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6531315643,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-22 12:18:00",
+        "end_at": "2026-11-22 14:31:00",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 7980,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-22 14:40:51",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了2小时13分钟",
+        "unit_type": 1,
+        "draft_id": 268431629,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6529727455,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-22 08:26:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-22 09:06:11",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6529426247,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-22 00:00:00",
+        "end_at": "2026-11-22 08:08:25",
+        "record_detail": {
+          "relation_id": 6529426245,
+          "time_source": 1
+        },
+        "quantity": 29305,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-22 08:08:25",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了8小时8分钟",
+        "unit_type": 1,
+        "draft_id": 268191846,
+        "bbj_baby_id": 124116844
+      }
+    ],
+    "summary": {
+      "date": "2026-11-22",
+      "detail": [
+        {
+          "uni": "2_0",
+          "name": "睡眠",
+          "record_type": 2,
+          "count": 4,
+          "time": 40323,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        },
+        {
+          "uni": "4_0",
+          "name": "换尿布",
+          "record_type": 4,
+          "count": 4,
+          "time": 0,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        },
+        {
+          "uni": "11_0",
+          "name": "营养补剂",
+          "record_type": 11,
+          "count": 1,
+          "time": 0,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-11-21",
+    "records": [
+      {
+        "id": 6529426245,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-21 21:49:53",
+        "end_at": "2026-11-21 23:59:59",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 7806,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-22 08:08:25",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了2小时10分钟",
+        "unit_type": 1,
+        "draft_id": 268191846,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6527381849,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-21 20:00:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-21 20:15:30",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6527383223,
+        "user_id": 608367633,
+        "uni": "5_0",
+        "record_type": 5,
+        "record_category": 0,
+        "start_at": "2026-11-21 19:49:00",
+        "end_at": "2026-11-21 19:55:00",
+        "record_detail": {
+          "time_source": 2
+        },
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-21 20:15:47",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "洗澡",
+        "record_content": "6分钟",
+        "unit_type": 1,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6526462705,
+        "user_id": 608367633,
+        "uni": "11_0",
+        "record_type": 11,
+        "record_category": 0,
+        "start_at": "2026-11-21 16:45:00",
+        "end_at": "",
+        "record_detail": {
+          "nutritional_supplements": [
+            {
+              "name": "维生素AD",
+              "quantity": "1",
+              "unit": "粒"
+            }
+          ]
+        },
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-21 16:46:00",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "营养补剂",
+        "record_content": "维生素AD，1粒",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6526462463,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-21 16:14:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-21 16:45:57",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6526060430,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-21 12:10:00",
+        "end_at": "2026-11-21 15:13:00",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 10980,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-21 15:15:58",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了3小时3分钟",
+        "unit_type": 1,
+        "draft_id": 267917175,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6523910401,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-21 07:43:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-21 07:43:21",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6523845293,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-21 00:00:00",
+        "end_at": "2026-11-21 07:25:00",
+        "record_detail": {
+          "relation_id": 6523845292,
+          "time_source": 1
+        },
+        "quantity": 26700,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-21 07:29:01",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了7小时25分钟",
+        "unit_type": 1,
+        "draft_id": 267660129,
+        "bbj_baby_id": 124116844
+      }
+    ],
+    "summary": {
+      "date": "2026-11-21",
+      "detail": [
+        {
+          "uni": "2_0",
+          "name": "睡眠",
+          "record_type": 2,
+          "count": 3,
+          "time": 45486,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        },
+        {
+          "uni": "4_0",
+          "name": "换尿布",
+          "record_type": 4,
+          "count": 3,
+          "time": 0,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        },
+        {
+          "uni": "11_0",
+          "name": "营养补剂",
+          "record_type": 11,
+          "count": 1,
+          "time": 0,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        },
+        {
+          "uni": "5_0",
+          "name": "洗澡",
+          "record_type": 5,
+          "count": 1,
+          "time": 360,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-11-20",
+    "records": [
+      {
+        "id": 6523845292,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-20 21:26:00",
+        "end_at": "2026-11-20 23:59:59",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 9239,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-21 07:29:01",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了2小时34分钟",
+        "unit_type": 1,
+        "draft_id": 267660129,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6521830433,
+        "user_id": 608367633,
+        "uni": "11_0",
+        "record_type": 11,
+        "record_category": 0,
+        "start_at": "2026-11-20 18:44:00",
+        "end_at": "",
+        "record_detail": {
+          "nutritional_supplements": [
+            {
+              "name": "维生素AD",
+              "quantity": "1",
+              "unit": "粒"
+            }
+          ]
+        },
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-20 19:44:58",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "营养补剂",
+        "record_content": "维生素AD，1粒",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6521829494,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-20 18:39:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-20 19:45:06",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6521417366,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-20 15:34:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-20 18:09:23",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6520597411,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-20 12:38:43",
+        "end_at": "2026-11-20 15:05:49",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 8826,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-20 15:05:50",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了2小时27分钟",
+        "unit_type": 1,
+        "draft_id": 267424905,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6520273824,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-20 08:18:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-20 13:51:33",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6518659418,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-20 00:00:00",
+        "end_at": "2026-11-20 08:10:00",
+        "record_detail": {
+          "relation_id": 6518659417,
+          "time_source": 1
+        },
+        "quantity": 29400,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-20 08:19:23",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了8小时10分钟",
+        "unit_type": 1,
+        "draft_id": 267201902,
+        "bbj_baby_id": 124116844
+      }
+    ],
+    "summary": {
+      "date": "2026-11-20",
+      "detail": [
+        {
+          "uni": "2_0",
+          "name": "睡眠",
+          "record_type": 2,
+          "count": 3,
+          "time": 47465,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        },
+        {
+          "uni": "4_0",
+          "name": "换尿布",
+          "record_type": 4,
+          "count": 3,
+          "time": 0,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        },
+        {
+          "uni": "11_0",
+          "name": "营养补剂",
+          "record_type": 11,
+          "count": 1,
+          "time": 0,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-11-23",
+    "records": [
+      {
+        "id": 6540635420,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-23 21:48:36",
+        "end_at": "2026-11-23 23:59:59",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 7883,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-24 08:56:57",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了2小时11分钟",
+        "unit_type": 1,
+        "draft_id": 269223756,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6538674127,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-23 19:31:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-23 21:31:20",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6536550364,
+        "user_id": 409898538,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-23 13:43:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-23 13:49:13",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6537787584,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-23 13:26:16",
+        "end_at": "2026-11-23 16:50:00",
+        "record_detail": {
+          "time_source": 2
+        },
+        "quantity": 12224,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-23 18:23:25",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了3小时24分钟",
+        "unit_type": 1,
+        "draft_id": 269006816,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6535197509,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-23 08:35:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-23 09:12:29",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6534901331,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-23 00:00:00",
+        "end_at": "2026-11-23 08:16:18",
+        "record_detail": {
+          "relation_id": 6534901330,
+          "time_source": 1
+        },
+        "quantity": 29778,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-23 08:16:18",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了8小时16分钟",
+        "unit_type": 1,
+        "draft_id": 268763086,
+        "bbj_baby_id": 124116844
+      }
+    ],
+    "summary": {
+      "date": "2026-11-23",
+      "detail": [
+        {
+          "uni": "2_0",
+          "name": "睡眠",
+          "record_type": 2,
+          "count": 3,
+          "time": 49885,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        },
+        {
+          "uni": "4_0",
+          "name": "换尿布",
+          "record_type": 4,
+          "count": 3,
+          "time": 0,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-11-24",
+    "records": [
+      {
+        "id": 6546091607,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-24 22:19:30",
+        "end_at": "2026-11-24 23:59:59",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 6029,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-25 08:44:00",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了1小时40分钟",
+        "unit_type": 1,
+        "draft_id": 269762087,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6544347415,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-24 21:41:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-24 22:08:45",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6543895133,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-24 18:25:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-24 20:33:25",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6543885366,
+        "user_id": 608367633,
+        "uni": "11_0",
+        "record_type": 11,
+        "record_category": 0,
+        "start_at": "2026-11-24 18:22:00",
+        "end_at": "",
+        "record_detail": {
+          "nutritional_supplements": [
+            {
+              "name": "维生素AD",
+              "quantity": "1",
+              "unit": "粒"
+            }
+          ]
+        },
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-24 20:32:07",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "营养补剂",
+        "record_content": "维生素AD，1粒",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6543891636,
+        "user_id": 608367633,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-24 17:32:00",
+        "end_at": "2026-11-24 18:05:00",
+        "record_detail": {
+          "time_source": 2
+        },
+        "quantity": 1980,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-24 20:32:42",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了33分钟",
+        "unit_type": 1,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6543884113,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-24 14:30:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-24 20:31:17",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6541853067,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-24 12:30:00",
+        "end_at": "2026-11-24 13:02:00",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 1920,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-24 13:07:13",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了32分钟",
+        "unit_type": 1,
+        "draft_id": 269472120,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6540706514,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-24 09:10:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-24 09:10:34",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6540635424,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-24 00:00:00",
+        "end_at": "2026-11-24 08:56:57",
+        "record_detail": {
+          "relation_id": 6540635420,
+          "time_source": 1
+        },
+        "quantity": 32217,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-24 08:56:57",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了8小时57分钟",
+        "unit_type": 1,
+        "draft_id": 269223756,
+        "bbj_baby_id": 124116844
+      }
+    ],
+    "summary": {
+      "date": "2026-11-24",
+      "detail": [
+        {
+          "uni": "2_0",
+          "name": "睡眠",
+          "record_type": 2,
+          "count": 4,
+          "time": 42146,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        },
+        {
+          "uni": "4_0",
+          "name": "换尿布",
+          "record_type": 4,
+          "count": 4,
+          "time": 0,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        },
+        {
+          "uni": "11_0",
+          "name": "营养补剂",
+          "record_type": 11,
+          "count": 1,
+          "time": 0,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-11-25",
+    "records": [
+      {
+        "id": 6551494154,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-25 22:52:19",
+        "end_at": "2026-11-25 23:59:59",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 4060,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-26 08:21:44",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了1小时8分钟",
+        "unit_type": 1,
+        "draft_id": 270300780,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6549903365,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-25 21:16:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-25 22:17:05",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6549904630,
+        "user_id": 608367633,
+        "uni": "11_0",
+        "record_type": 11,
+        "record_category": 0,
+        "start_at": "2026-11-25 18:17:00",
+        "end_at": "",
+        "record_detail": {
+          "nutritional_supplements": [
+            {
+              "name": "维生素AD",
+              "quantity": "1",
+              "unit": "粒"
+            }
+          ]
+        },
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-25 22:17:25",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "营养补剂",
+        "record_content": "维生素AD，1粒",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6548522417,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-25 15:00:21",
+        "end_at": "2026-11-25 17:17:25",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 8224,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-25 17:17:24",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了2小时17分钟",
+        "unit_type": 1,
+        "draft_id": 270087143,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6546632930,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 43,
+        "start_at": "2026-11-25 10:19:00",
+        "end_at": "",
+        "record_detail": {
+          "shit_color": 2,
+          "shit_shape": 7
+        },
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-25 10:33:57",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "臭臭+嘘嘘 黄绿色、泥土状",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6546631585,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-25 08:55:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-25 10:33:40",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6546091608,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-25 00:00:00",
+        "end_at": "2026-11-25 08:43:58",
+        "record_detail": {
+          "relation_id": 6546091607,
+          "time_source": 1
+        },
+        "quantity": 31438,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-25 08:44:00",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了8小时44分钟",
+        "unit_type": 1,
+        "draft_id": 269762087,
+        "bbj_baby_id": 124116844
+      }
+    ],
+    "summary": {
+      "date": "2026-11-25",
+      "detail": [
+        {
+          "uni": "2_0",
+          "name": "睡眠",
+          "record_type": 2,
+          "count": 3,
+          "time": 43722,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        },
+        {
+          "uni": "4_0",
+          "name": "换尿布",
+          "record_type": 4,
+          "count": 3,
+          "time": 0,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        },
+        {
+          "uni": "11_0",
+          "name": "营养补剂",
+          "record_type": 11,
+          "count": 1,
+          "time": 0,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-11-27",
+    "records": [
+      {
+        "id": 6562827038,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-27 23:10:00",
+        "end_at": "2026-11-27 23:59:59",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 2999,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-28 09:21:28",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了50分钟",
+        "unit_type": 1,
+        "draft_id": 271339301,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6560835427,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-27 21:56:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-27 21:56:12",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6559635370,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-27 16:30:00",
+        "end_at": "2026-11-27 17:25:00",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 3300,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-27 17:34:23",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了55分钟",
+        "unit_type": 1,
+        "draft_id": 271164407,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6558864186,
+        "user_id": 409898538,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-27 14:35:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-27 14:42:28",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6558863583,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-27 11:49:00",
+        "end_at": "2026-11-27 12:39:00",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 3000,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-27 14:42:20",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了50分钟",
+        "unit_type": 1,
+        "draft_id": 271006564,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6559381592,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-27 08:20:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-27 16:38:04",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6556932590,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-27 00:26:38",
+        "end_at": "2026-11-27 08:06:14",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 27576,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-27 08:06:14",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了7小时40分钟",
+        "unit_type": 1,
+        "draft_id": 270845418,
+        "bbj_baby_id": 124116844
+      }
+    ],
+    "summary": {
+      "date": "2026-11-27",
+      "detail": [
+        {
+          "uni": "2_0",
+          "name": "睡眠",
+          "record_type": 2,
+          "count": 4,
+          "time": 36875,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        },
+        {
+          "uni": "4_0",
+          "name": "换尿布",
+          "record_type": 4,
+          "count": 3,
+          "time": 0,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-11-26",
+    "records": [
+      {
+        "id": 6555610713,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-26 23:10:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-26 23:16:47",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6554713107,
+        "user_id": 608367633,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-26 18:35:51",
+        "end_at": "2026-11-26 19:45:00",
+        "record_detail": {
+          "time_source": 2
+        },
+        "quantity": 4149,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-26 19:47:34",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了1小时9分钟",
+        "unit_type": 1,
+        "draft_id": 270686552,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6554356819,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-26 18:22:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-26 18:27:01",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6554380571,
+        "user_id": 608367633,
+        "uni": "5_0",
+        "record_type": 5,
+        "record_category": 0,
+        "start_at": "2026-11-26 18:14:00",
+        "end_at": "2026-11-26 18:20:00",
+        "record_detail": {
+          "time_source": 2
+        },
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-26 18:32:12",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "洗澡",
+        "record_content": "6分钟",
+        "unit_type": 1,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6554377598,
+        "user_id": 608367633,
+        "uni": "11_0",
+        "record_type": 11,
+        "record_category": 0,
+        "start_at": "2026-11-26 16:03:00",
+        "end_at": "",
+        "record_detail": {
+          "nutritional_supplements": [
+            {
+              "name": "维生素AD",
+              "quantity": "1",
+              "unit": "粒"
+            }
+          ]
+        },
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-26 18:31:34",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "营养补剂",
+        "record_content": "维生素AD，1粒",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6554381880,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-26 14:16:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-26 18:32:29",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6553190463,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-26 12:01:13",
+        "end_at": "2026-11-26 14:07:37",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 7584,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-26 14:07:37",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了2小时6分钟",
+        "unit_type": 1,
+        "draft_id": 270497087,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6552578509,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-26 08:31:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-26 12:05:28",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6551494155,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-26 00:00:00",
+        "end_at": "2026-11-26 08:21:44",
+        "record_detail": {
+          "relation_id": 6551494154,
+          "time_source": 1
+        },
+        "quantity": 30104,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-26 08:21:44",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了8小时22分钟",
+        "unit_type": 1,
+        "draft_id": 270300780,
+        "bbj_baby_id": 124116844
+      }
+    ],
+    "summary": {
+      "date": "2026-11-26",
+      "detail": [
+        {
+          "uni": "2_0",
+          "name": "睡眠",
+          "record_type": 2,
+          "count": 3,
+          "time": 41837,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        },
+        {
+          "uni": "4_0",
+          "name": "换尿布",
+          "record_type": 4,
+          "count": 4,
+          "time": 0,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        },
+        {
+          "uni": "11_0",
+          "name": "营养补剂",
+          "record_type": 11,
+          "count": 1,
+          "time": 0,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        },
+        {
+          "uni": "5_0",
+          "name": "洗澡",
+          "record_type": 5,
+          "count": 1,
+          "time": 360,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-11-28",
+    "records": [
+      {
+        "id": 6566268915,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 43,
+        "start_at": "2026-11-28 21:47:00",
+        "end_at": "",
+        "record_detail": {
+          "shit_color": 3,
+          "shit_shape": 7
+        },
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-28 22:31:15",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "臭臭+嘘嘘 墨绿色、泥土状",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6566087292,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-28 20:08:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-28 21:08:24",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6565687557,
+        "user_id": 608367633,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-28 17:04:10",
+        "end_at": "2026-11-28 19:44:38",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 9628,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-28 19:44:46",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了2小时40分钟",
+        "unit_type": 1,
+        "draft_id": 271687798,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6564362668,
+        "user_id": 608367633,
+        "uni": "11_0",
+        "record_type": 11,
+        "record_category": 0,
+        "start_at": "2026-11-28 14:45:00",
+        "end_at": "",
+        "record_detail": {
+          "nutritional_supplements": [
+            {
+              "name": "维生素AD",
+              "quantity": "1",
+              "unit": "粒"
+            }
+          ]
+        },
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-28 14:45:53",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "营养补剂",
+        "record_content": "维生素AD，1粒",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6564304932,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-28 14:13:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-28 14:32:48",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6563965550,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-28 12:10:00",
+        "end_at": "2026-11-28 13:05:00",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 3300,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-28 13:20:04",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了55分钟",
+        "unit_type": 1,
+        "draft_id": 271535481,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6563719126,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-28 09:24:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-28 12:31:01",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6562827039,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-28 00:00:00",
+        "end_at": "2026-11-28 09:13:00",
+        "record_detail": {
+          "relation_id": 6562827038,
+          "time_source": 1
+        },
+        "quantity": 33180,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-28 09:21:28",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了9小时13分钟",
+        "unit_type": 1,
+        "draft_id": 271339301,
+        "bbj_baby_id": 124116844
+      }
+    ],
+    "summary": {
+      "date": "2026-11-28",
+      "detail": [
+        {
+          "uni": "2_0",
+          "name": "睡眠",
+          "record_type": 2,
+          "count": 3,
+          "time": 46108,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        },
+        {
+          "uni": "4_0",
+          "name": "换尿布",
+          "record_type": 4,
+          "count": 4,
+          "time": 0,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        },
+        {
+          "uni": "11_0",
+          "name": "营养补剂",
+          "record_type": 11,
+          "count": 1,
+          "time": 0,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-11-30",
+    "records": [
+      {
+        "id": 6579456502,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-30 23:15:37",
+        "end_at": "2026-11-30 23:59:59",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 2662,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-12-01 09:51:01",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了44分钟",
+        "unit_type": 1,
+        "draft_id": 272888831,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6577237204,
+        "user_id": 608367633,
+        "uni": "11_0",
+        "record_type": 11,
+        "record_category": 0,
+        "start_at": "2026-11-30 21:40:00",
+        "end_at": "",
+        "record_detail": {
+          "nutritional_supplements": [
+            {
+              "name": "维生素AD",
+              "quantity": "1",
+              "unit": "粒"
+            }
+          ]
+        },
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-30 21:40:26",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "营养补剂",
+        "record_content": "维生素AD，1粒",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6577232155,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-30 21:39:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-30 21:39:19",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6576280812,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-30 18:17:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-30 18:17:48",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6575489632,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-30 15:10:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-30 15:24:57",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6576147151,
+        "user_id": 608367633,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-30 15:06:30",
+        "end_at": "2026-11-30 17:48:49",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 9739,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-30 17:48:57",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了2小时42分钟",
+        "unit_type": 1,
+        "draft_id": 272679097,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6574081869,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-30 10:06:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-30 10:28:06",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6573881381,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-30 00:26:00",
+        "end_at": "2026-11-30 09:44:00",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 33480,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-30 09:44:53",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了9小时18分钟",
+        "unit_type": 1,
+        "draft_id": 272392938,
+        "bbj_baby_id": 124116844
+      }
+    ],
+    "summary": {
+      "date": "2026-11-30",
+      "detail": [
+        {
+          "uni": "2_0",
+          "name": "睡眠",
+          "record_type": 2,
+          "count": 3,
+          "time": 45881,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        },
+        {
+          "uni": "4_0",
+          "name": "换尿布",
+          "record_type": 4,
+          "count": 4,
+          "time": 0,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        },
+        {
+          "uni": "11_0",
+          "name": "营养补剂",
+          "record_type": 11,
+          "count": 1,
+          "time": 0,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        }
+      ]
+    },
+    "append_params": [
+      {
+        "key": "tab",
+        "value": "2"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "records": [
+      {
+        "id": 6572098360,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-29 23:38:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-29 23:38:12",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6571617071,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-29 19:50:00",
+        "end_at": "2026-11-29 21:09:00",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 4740,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-29 21:21:29",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了1小时19分钟",
+        "unit_type": 1,
+        "draft_id": 272261423,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6571600523,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-29 19:12:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-29 21:17:58",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6570209931,
+        "user_id": 608367633,
+        "uni": "11_0",
+        "record_type": 11,
+        "record_category": 0,
+        "start_at": "2026-11-29 16:12:00",
+        "end_at": "",
+        "record_detail": {
+          "nutritional_supplements": [
+            {
+              "name": "维生素AD",
+              "quantity": "1",
+              "unit": "粒"
+            }
+          ]
+        },
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-29 16:12:58",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "营养补剂",
+        "record_content": "维生素AD，1粒",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6570204514,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-29 15:50:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-29 16:11:46",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6569921477,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-29 12:36:00",
+        "end_at": "2026-11-29 15:05:00",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 8940,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-29 15:08:56",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了2小时29分钟",
+        "unit_type": 1,
+        "draft_id": 272067247,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6568133428,
+        "user_id": 608367633,
+        "uni": "4_0",
+        "record_type": 4,
+        "record_category": 41,
+        "start_at": "2026-11-29 08:52:00",
+        "end_at": "",
+        "record_detail": {},
+        "quantity": 0,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-29 08:52:14",
+        "can_edit": true,
+        "follower": {
+          "user_id": 608367633,
+          "relation_name": "爸爸"
+        },
+        "record_type_name": "换尿布",
+        "record_content": "嘘嘘",
+        "unit_type": 0,
+        "draft_id": 0,
+        "bbj_baby_id": 124116844
+      },
+      {
+        "id": 6567992472,
+        "user_id": 409898538,
+        "uni": "2_0",
+        "record_type": 2,
+        "record_category": 0,
+        "start_at": "2026-11-29 00:41:00",
+        "end_at": "2026-11-29 08:15:00",
+        "record_detail": {
+          "time_source": 1
+        },
+        "quantity": 27240,
+        "remark": "",
+        "status": 1,
+        "update_at": "2026-11-29 08:25:59",
+        "can_edit": true,
+        "follower": {
+          "user_id": 409898538,
+          "relation_name": "妈妈"
+        },
+        "record_type_name": "睡眠",
+        "record_content": "睡了7小时34分钟",
+        "unit_type": 1,
+        "draft_id": 271880125,
+        "bbj_baby_id": 124116844
+      }
+    ],
+    "summary": {
+      "date": "2026-11-29",
+      "detail": [
+        {
+          "uni": "2_0",
+          "name": "睡眠",
+          "record_type": 2,
+          "count": 3,
+          "time": 40920,
+          "milliliter": 0,
+          "gram": 0,
+          "new_gram": "",
+          "time_left": 0,
+          "time_right": 0
+        },
+        {
+          "uni": "4_0",
+          "name": "换尿布",
+          "record_type": 4,
+          "count": 4,
           "time": 0,
           "milliliter": 0,
           "gram": 0,
